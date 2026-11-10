@@ -1,0 +1,5 @@
+b8c2a02 | LOYERINC | 2026-11-10T21:38:06+01:00 | Preventive Maintenance: split data checks into small functions
+27ccbe2 | LOYERINC | 2026-11-10T21:38:03+01:00 | Perfective Maintenance: show a clear stock table
+ee84f08 | LOYERINC | 2026-11-10T21:38:02+01:00 | Adaptive Maintenance: use Decimal for money sums
+4f6d6a9 | LOYERINC | 2026-11-10T21:38:01+01:00 | Corrective Maintenance: multiply quantity by price
+7e32f54 | LOYERINC | 2026-11-10T21:37:19+01:00 | Add the Lab 3 stock app with the given sum error
