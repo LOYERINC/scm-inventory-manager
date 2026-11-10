@@ -4,7 +4,7 @@ from inventory import ITEMS
 
 
 def total_stock_value(items):
-    return sum(item["quantity"] + item["price"] for item in items)
+    return sum(item["quantity"] * item["price"] for item in items)
 
 
 if __name__ == "__main__":
