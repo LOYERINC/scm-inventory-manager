@@ -1,15 +1,19 @@
-# Inventory Manager
+# Inventory Manager - Lab 3
 
-This Lab 3 app holds stock data and shows its total value.
-
-Run it with Python 3.12 or later:
+This app shows a stock list and its total value.
 
 ```powershell
 python app.py
 ```
 
-inventory.py holds each item name, quantity, and price.
-app.py starts the app and finds the total stock value.
-requirements.txt lists the setup needs.
+Use Python 3.12 or later. No extra packages are needed.
 
-The starter code has a sum error for the Corrective Maintenance task.
+- inventory.py holds item names, quantities, and prices.
+- app.py shows the stock table.
+- utils/helpers.py checks the data and finds the total.
+- requirements.txt states the setup needs.
+- changelog.txt lists commits, names, and dates.
+- STATUS_ACCOUNTING.md links each task to its commit.
+
+The work is on dev. The release tag is v1.0.
+The sample total is 22000.00. An empty list has a total of 0.00.

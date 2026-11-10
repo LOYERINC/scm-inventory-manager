@@ -1,4 +1,4 @@
-"""Hold the sample stock list."""
+"""Hold each item name, quantity, and price."""
 
 ITEMS = [
     {"item_name": "Notebook", "quantity": 10, "price": 500},
