@@ -18,4 +18,4 @@ Use Python 3.12 or later. No extra packages are needed.
 The work is on dev. The release tag is v1.0.
 The sample total is 22000.00. An empty list has a total of 0.00.
 
-The group report is in report/sen401-labs-report.pdf. It covers all four labs.
+The group report is in report.pdf. It covers all four labs.
